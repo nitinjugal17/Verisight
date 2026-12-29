@@ -1,0 +1,6 @@
+{
+  "name": "VeriSight KYC",
+  "description": "Offline forensic biometric KYC verification app powered by OpenCV 4.10 and ONNX Runtime with 8 FP32 models, 29-check FISWG & age-progression parity, 512px zoom comparator, anti-spoof liveness, and persistent re-learn calibration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

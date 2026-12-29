@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer crisp biometric shield silhouette -->
+    <path
+        android:pathData="M54,23 L77,31 L77,53 C77,67.5 67.2,79.8 54,85 C40.8,79.8 31,67.5 31,53 L31,31 Z"
+        android:strokeWidth="2.8"
+        android:strokeLineJoin="round"
+        android:fillColor="#0D1F3C">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="31"
+                android:startY="23"
+                android:endX="77"
+                android:endY="85">
+                <item android:offset="0" android:color="#FF38BDF8" />
+                <item android:offset="1" android:color="#FF10B981" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 4 sharp precision viewfinder corner brackets -->
+    <path
+        android:pathData="M41,45 L41,39 L47,39 M67,45 L67,39 L61,39 M41,61 L41,67 L47,67 M67,61 L67,67 L61,67"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FF38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Stylized biometric eye / iris lens -->
+    <path
+        android:pathData="M39,53 C43.5,45.5 64.5,45.5 69,53 C64.5,60.5 43.5,60.5 39,53 Z"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:fillColor="#163059">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="39"
+                android:startY="53"
+                android:endX="69"
+                android:endY="53">
+                <item android:offset="0" android:color="#FF7DD3FC" />
+                <item android:offset="1" android:color="#FF34D399" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Outer iris ring -->
+    <path
+        android:pathData="M54,46.5 A6.5,6.5 0 1,1 53.99,46.5 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FF34D399"
+        android:fillColor="#FF071225" />
+
+    <!-- Sharp pupil core -->
+    <path
+        android:pathData="M54,50 A3,3 0 1,1 53.99,50 Z"
+        android:fillColor="#FF38BDF8" />
+
+    <!-- Specular glint dot -->
+    <path
+        android:pathData="M56.2,49.8 A1.3,1.3 0 1,1 56.19,49.8 Z"
+        android:fillColor="#FFFFFFFF" />
+
+    <!-- Subtle horizontal forensic scan beam -->
+    <path
+        android:pathData="M37,53 L71,53"
+        android:strokeWidth="1.0"
+        android:strokeColor="#8034D399"
+        android:strokeLineCap="round" />
+
+    <!-- Tiny verified checkmark emblem in lower shield point -->
+    <path
+        android:pathData="M49.5,73.5 L52.6,76.6 L58.8,70.4"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF22C55E"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+</vector>

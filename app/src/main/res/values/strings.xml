@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VeriSight KYC</string>
+    <string name="made_with">Made with</string>
+    <string name="in_bharat">in Bharat</string>
+    <string name="logo_cd">VeriSight KYC logo</string>
+    <string name="flag_bharat_cd">Flag of Bharat</string>
+</resources>
